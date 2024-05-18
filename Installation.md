@@ -1,0 +1,13 @@
+- Téléchargez et installez [Java 17 (MSI)](https://adoptium.net/temurin/releases/?os=windows&arch=x64&package=jre&version=17))
+- Téléchargez le [modpack](https://mega.nz/file/RCER3AbS#EPI_4b8ASLSqgljXPeTogWyh0EEEbKKcPeQops1mC9M)
+- Téléchargez et installez le [lanceur](https://prismlauncher.org/download/)
+- Dans la mémoire mettez **8640 ** MiB en minimal **ET** maximal
+- Choisissez ce que vous voulez pour le thème 
+- Une fois lancé, choisissez **Nouvelle instance**
+- Ne touchez à rien et cliquez sur **Importer**
+- Cliquez sur **Parcourir** et sélectionnez le modpack téléchargé plus tôt
+- Cliquez sur **OK**
+- Vous pouvez maintenant lancer le jeu
+- Au premier lancement il vous sera demandé de lier votre compte Microsoft
+- Suivez les instructions pour lier votre compte et pour jouer au jeu
+- Bon jeu !
