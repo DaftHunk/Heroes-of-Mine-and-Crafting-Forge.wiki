@@ -1,0 +1,10 @@
+## Quêtes
+## Utilitaires
+## Jouabilité
+## Equipement
+## Voyage
+## Survie
+## Industrie
+## Alimentation
+## Village
+## Cobblemon
