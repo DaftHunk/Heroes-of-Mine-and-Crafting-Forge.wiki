@@ -3,7 +3,7 @@ Vous y trouverez toutes les infos dont vous aurez besoin.
 Utilisez le menu à droite pour naviguer dans le wiki ->
 
 ### Bugs
-En cas de bug, vous pouvez créer un ticket [ici](https://github.com/DaftHunk/Heroes-of-Mine-and-Crafting-Forge/issues) (merci de vérifier avant s'il n'est pas déjà remonté)
+En cas de soucis, vous pouvez créer un ticket [ici](https://github.com/DaftHunk/Heroes-of-Mine-and-Crafting-Forge/issues) (merci de vérifier avant s'il n'est pas déjà remonté)
 ### Suggestions 
 Vous pouvez proposer vos suggestions dans ce [salon](https://discord.com/channels/292714312810627073/463355007820103691)
 ### Carte en ligne
