@@ -1,3 +1,10 @@
+# Heroes of Mine and Crafting
+Est un serveur Minecraft moddé autour du thème **Steampunk**. 
+En commençant à l'**âge du fer** votre faction évoluera à travers l'**âge de la vapeur** et sera acteur de la révolution industrielle ! 
+Avec le temps vous pourrez même maitriser la fée électricité et la production pétrolifère pour démultiplier votre productivité. 
+
+Si la base du modpack est un mix entre **Factorio** et **Palworld**, divers gameplay s'offre à vous selon ce que vous aimez faire :
+
 ### L'industrie
 Créez votre industrie automatisé à base de tapis roulant et de machines le tout actionnés par le mouvement de rouages
 https://www.youtube.com/watch?v=rR8W-f9YhYA
