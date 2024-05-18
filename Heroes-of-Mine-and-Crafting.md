@@ -48,6 +48,7 @@ Pas de panique, l'idée du modpack est de convenir au plus de personnes possible
 - Respectez les zones de claim. Si vous êtes dans une zone revendiquée par une autre équipe, ne détruisez pas de structures et ne tuez pas de PNJ.
 - Revendiquez vos zones via la mécanique de claim de FTB sur la carte.
 - Une seule colonie est autorisée par faction. Vous ne pouvez pas construire une colonie par membre de votre équipe dans le but d’avoir plus de ressources/couvrir plus de territoire.
+- Il est interdit de construire des portails du Nether, seuls ceux générés naturellement sont autorisés.
 
 ### Règles techniques
 - L'utilisation de logiciels tiers est interdite. (X-Ray, etc…)
@@ -69,4 +70,13 @@ Pas de panique, l'idée du modpack est de convenir au plus de personnes possible
 - Bon jeu !
 
 ## Les mods
-
+### Quêtes
+### Utilitaires
+### Jouabilité
+### Equipement
+### Voyage
+### Survie
+### Industrie
+### Alimentation
+### Village
+### Cobblemon
