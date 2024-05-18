@@ -1,0 +1,25 @@
+Nous possédons une pléthore de mods améliorant la qualité de vie.
+# Interface
+* https://www.curseforge.com/minecraft/mc-mods/better-advancements
+* https://www.curseforge.com/minecraft/mc-mods/inventory-hud-forge
+* https://modrinth.com/mod/pick-up-notifier
+* https://modrinth.com/mod/tips
+* https://modrinth.com/mod/jade
+# Inventaire
+* https://modrinth.com/mod/tool-stats
+* https://modrinth.com/mod/legendary-tooltips
+* https://modrinth.com/mod/item-highlighter
+* https://modrinth.com/mod/equipment-compare
+# Artisanat
+* https://modrinth.com/mod/polymorph
+* https://modrinth.com/mod/mouse-tweaks
+* https://modrinth.com/mod/crafting-tweaks
+* https://modrinth.com/mod/visual-workbench
+* https://modrinth.com/mod/easy-anvils
+* https://modrinth.com/mod/easy-magic
+* https://modrinth.com/mod/enchantment-descriptions
+# EMI
+* https://modrinth.com/mod/emi
+* https://modrinth.com/mod/emiffect
+* https://modrinth.com/mod/emitrades
+* https://modrinth.com/mod/emi-loot
