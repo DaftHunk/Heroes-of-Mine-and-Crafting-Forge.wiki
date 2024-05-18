@@ -7,3 +7,5 @@ Avec le temps vous pourrez même maitriser la fée électricité et la productio
 
 Si la base du modpack est un mix entre **Factorio** et **Palworld**, divers gameplay s'offre à vous selon ce que vous aimez faire :
 [Description du pack](https://github.com/DaftHunk/Heroes-of-Mine-and-Crafting-Forge/wiki/Pr%C3%A9sentation)
+
+Utilisez le menu à droite pour naviguer dans le wiki ->
